@@ -1,0 +1,15 @@
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: #000;
+  overflow: hidden;
+}
+
+/* Pixel perfect: evita blur quando o canvas é escalado */
+canvas {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
